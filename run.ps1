@@ -2,7 +2,7 @@
     $ErrorActionPreference = 'Stop'
     $ProgressPreference    = 'SilentlyContinue'
 
-    $ScriptUrl  = 'https://raw.githubusercontent.com/<USER>/<REPO>/main/WinGetAppManager.ps1'
+    $ScriptUrl  = 'https://raw.githubusercontent.com/tranquangthinh093-art/WinGet-App-Manager/main/WinGetAppManager.ps1'
     $WorkDir    = Join-Path $env:TEMP 'WinGetAppManager'
     $TargetFile = Join-Path $WorkDir 'WinGetAppManager.ps1'
 
